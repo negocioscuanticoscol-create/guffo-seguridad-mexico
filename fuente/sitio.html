@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guffo Seguridad · Estudio base para entrar a México</title>
+<style>
+:root{--ink:#1c2126;--mute:#6b7680;--line:#e3e6e9;--bg:#f6f5f2;--card:#fff;--acc:#d9540b;--acc-soft:#fdeee4;--ok:#1f7a4d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--acc)}
+.barra{position:sticky;top:0;z-index:5;background:rgba(28,33,38,.96);color:#fff;padding:9px 20px;display:flex;gap:16px;align-items:center;font-size:13.5px}
+.barra b{font-weight:650}.barra a{color:#fff;text-decoration:none;margin-left:auto;background:var(--acc);padding:6px 16px;border-radius:999px;font-weight:700}
+.portada{background:var(--ink);color:#fff;padding:9vh 24px 7vh;min-height:88vh;display:flex;flex-direction:column;justify-content:center}
+.portada .in{max-width:1000px;margin:0 auto;width:100%}
+.ceja{color:#ffb287;letter-spacing:.16em;text-transform:uppercase;font-size:12.5px;font-weight:600}
+.portada h1{font-size:clamp(34px,6.4vw,68px);line-height:1.03;letter-spacing:-.025em;margin:14px 0 16px;text-wrap:balance}
+.portada h1 em{font-style:normal;color:var(--acc)}
+.portada p.sub{font-size:clamp(16px,2.1vw,20px);color:#c9d0d6;max-width:46ch;margin:0 0 28px}
+.fotos{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 28px}.fotos img{width:104px;height:104px;object-fit:cover;border-radius:12px;background:#fff}
+.meta{font-size:13.5px;color:#9aa5ae}.ir{display:inline-block;margin-top:22px;background:var(--acc);color:#fff;text-decoration:none;padding:11px 20px;border-radius:999px;font-weight:600}
+.indice{max-width:1000px;margin:0 auto;padding:56px 24px 24px}
+.indice h2{font-size:28px;margin:0 0 6px;letter-spacing:-.01em}.indice p{color:var(--mute);margin:0 0 20px}
+.indice ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+.indice a{display:flex;gap:12px;align-items:baseline;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 15px;text-decoration:none;color:var(--ink);font-weight:560}
+.indice li.dest{grid-column:1/-1}.indice li.dest a{background:var(--acc);border-color:var(--acc);color:#fff;font-size:19px;font-weight:700;padding:18px 18px;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}.indice li.dest a span{color:#fff;font-size:15px}.indice li.dest em{margin-left:auto;font-style:normal;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;background:#fff;color:var(--acc);border-radius:999px;padding:4px 10px;text-decoration:none;display:inline-block}
+.dol h4{margin:14px 0 4px;font-size:15px}.dol h4:first-child{margin-top:0}.dol ul{margin:0 0 6px;padding-left:18px;font-size:14px}.dol li{margin:3px 0}.dol b{font-weight:650}
+details.grupo{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:0 0 12px;overflow:hidden}details.grupo[open]{border-color:var(--ink)}details.grupo>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding:20px 22px}details.grupo>summary::-webkit-details-marker{display:none}details.grupo>summary::before{display:none!important;content:none!important}details.grupo>summary::after{content:'+';margin-left:auto;font-size:26px;line-height:1;color:var(--acc);font-weight:400}details.grupo[open]>summary::after{content:'–'}details.grupo>summary:hover{background:#faf9f6}.grupo b{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--acc);border-radius:999px;padding:5px 11px;white-space:nowrap}.grupo h3{margin:0;font-size:20px;letter-spacing:-.01em}.grupo i{font-style:normal;font-size:13px;color:var(--mute);white-space:nowrap}details.grupo>ol{padding:4px 18px 20px}@media(max-width:640px){details.grupo>summary{flex-wrap:wrap;gap:8px}.grupo i{width:100%}details.grupo>summary::after{position:absolute;right:38px}}.indice a.porhacer{border-style:dashed;color:var(--mute);font-weight:500;max-width:420px}.plan-sep{max-width:1000px;margin:0 auto;padding:48px 24px 0}.plan-sep div{background:var(--ink);color:#fff;border-radius:14px;padding:22px 24px}.plan-sep b{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#f3a676}.plan-sep h2{margin:4px 0 0;font-size:26px}
+.pag{display:none}.pag.activa{display:block}header.portada.pag.activa{display:flex}main section.sec{min-height:calc(100vh - 140px);padding-top:40px}.navpag{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:44px;padding-top:20px;border-top:1px solid var(--line)}.navpag a{display:inline-block;text-decoration:none;font-weight:700;font-size:15px;padding:11px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}.navpag a.idx{background:var(--acc);border-color:var(--acc);color:#fff}.navpag a.sig{margin-left:auto}.navpag a small{display:block;font-weight:500;font-size:11.5px;color:var(--mute)}
+.indice a:hover{border-color:var(--acc)}.indice a span{color:var(--acc);font-variant-numeric:tabular-nums;font-size:13px;font-weight:700}
+.sec{max-width:860px;margin:0 auto;padding:64px 24px 8px;scroll-margin-top:44px}.sec.wide{max-width:1240px}
+.num{color:var(--acc);font-weight:700;font-size:13px;letter-spacing:.1em;margin:0}
+.sec h2{font-size:clamp(26px,3.6vw,36px);line-height:1.12;letter-spacing:-.015em;margin:4px 0 18px;text-wrap:balance}
+.sec h3{font-size:18px;margin:30px 0 8px}
+.fig{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#fff;margin:8px 0}
+.scroll{overflow-x:auto;margin:14px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+th,td{text-align:left;padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:12.5px;color:var(--mute);font-weight:650;background:#fafafa}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}tr:last-child td{border-bottom:0}
+.thumb{width:56px;height:56px;border-radius:8px;object-fit:cover;background:#eef0f2;display:block}
+.volver{margin:30px 0 0}.volver a{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:11px 20px;border-radius:999px}.volver a:hover,.flot:hover,.barra a:hover{filter:brightness(1.08)}
+.flot{position:fixed;right:18px;bottom:18px;z-index:9;background:var(--acc);color:#fff;text-decoration:none;font-weight:800;font-size:16px;padding:14px 22px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.28);border:2px solid #fff;opacity:0;pointer-events:none;transition:opacity .2s}.flot.ver{opacity:1;pointer-events:auto}
+@media(max-width:600px){.flot{right:12px;bottom:12px;padding:13px 18px}}
+.tabs{display:flex;gap:8px;margin:14px 0;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:var(--card);padding:7px 14px;border-radius:999px;font:inherit;font-size:14.5px;cursor:pointer;color:var(--ink)}
+.tab[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.mapa{display:grid;grid-template-columns:1fr;gap:16px;font-size:15px;line-height:1.45}
+@media(max-width:900px){.mapa{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}.panel h3{margin:0 0 4px;font-size:15px}
+.hint{color:var(--mute);font-size:13px;margin:0 0 10px}
+details{border-top:1px solid var(--line)}details:first-of-type{border-top:0}
+summary{cursor:pointer;padding:10px 2px;list-style:none;display:flex;align-items:center;gap:8px}summary::-webkit-details-marker{display:none}
+summary::before{content:"▸";color:var(--mute);width:12px;display:inline-block;transition:transform .12s}details[open]>summary::before{transform:rotate(90deg)}
+.pais>summary{font-weight:700;font-size:17px;padding:12px 2px}.tipo{margin-left:18px}.tipo>summary{font-weight:650}.est h4{margin:16px 0 2px;font-size:15px}.est:first-child h4{margin-top:0}.marca{margin-left:20px}.marca>summary{padding:7px 2px}
+.count{margin-left:auto;font-size:12px;color:var(--mute);font-weight:400;white-space:nowrap}.count.on{color:var(--ok);font-weight:600}
+.modelo{display:grid;grid-template-columns:52px 1fr auto auto;gap:10px;align-items:center;margin:0 0 6px 40px;padding:8px 10px;border:1px solid var(--line);border-radius:10px}
+.modelo.g{border-color:var(--ok)}.modelo.p{border-color:var(--acc);background:var(--acc-soft)}
+.checks{display:flex;flex-direction:column;gap:5px}.chk{display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:4px 10px 4px 6px;cursor:pointer;white-space:nowrap;background:var(--card)}.chk input{width:16px;height:16px;margin:0}.chk.cg input{accent-color:var(--ok)}.chk.cp input{accent-color:var(--acc)}.chk.cg.on{border-color:var(--ok);color:var(--ok)}.chk.cp.on{border-color:var(--acc);background:var(--acc);color:#fff}
+.dolor{display:block;font-size:12px;color:var(--mute);margin:0 0 8px 40px}.modelo .dolor{grid-column:1/-1;margin:0}.dolor span{display:block;font-weight:600;margin-bottom:3px}.dolor textarea{width:100%;box-sizing:border-box;font:inherit;font-size:13px;color:var(--ink);border:1px dashed var(--line);border-radius:8px;padding:6px 8px;resize:vertical;background:var(--card)}.dolor textarea:focus{outline:2px solid var(--acc);border-style:solid}table.matriz .dd{margin-top:4px;color:#a33;font-size:12px}
+table.cob{font-size:12px}table.cob th{font-size:11px;white-space:nowrap;padding:6px 5px}table.cob td{text-align:center;padding:5px;color:var(--mute)}table.cob td.tt{text-align:left;font-weight:600;color:var(--ink);white-space:nowrap}table.cob td.si{color:var(--ok);font-size:15px}table.cob td.quiza{font-size:14px}.cuadro>summary{color:var(--acc)}
+.busca{font-style:italic}
+.panel.plan{border:2px solid var(--acc)}table.matriz td{vertical-align:top;min-width:120px;font-size:12.5px}table.matriz td.tt{font-weight:650}table.matriz td.vac{color:var(--mute)}table.matriz td.esplan{background:var(--acc-soft);box-shadow:inset 3px 0 0 var(--acc)}table.matriz small{color:var(--mute)}
+@media(max-width:640px){.modelo{grid-template-columns:52px 1fr;margin-left:12px}.modelo .precio{grid-column:2}.checks{grid-column:1/-1;flex-direction:row}}
+
+.modelo .thumb{width:52px;height:52px}.nofoto{display:flex;align-items:center;justify-content:center;font-size:10px;color:var(--mute);text-align:center;line-height:1.1}
+.mn{font-weight:600}.mm{font-size:12.5px;color:var(--mute)}.mm a{color:inherit}
+.precio{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.precio small{display:block;color:var(--mute)}
+.vacio{margin:0 0 10px 20px;color:var(--mute);font-size:13px}
+.panel table{border:0;font-size:13.5px}.panel th{background:none}tr.falta td{color:var(--mute)}
+.acciones{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+button.b{border:1px solid var(--line);background:var(--card);padding:8px 12px;border-radius:8px;font:inherit;font-size:14px;cursor:pointer}button.b.p{background:var(--acc);border-color:var(--acc);color:#fff}
+.resumen{display:flex;gap:18px;flex-wrap:wrap;margin:6px 0 12px}.resumen div{font-size:12.5px;color:var(--mute)}.resumen b{display:block;font-size:19px;color:var(--ink)}
+#aviso{font-size:12.5px;color:var(--ok);min-height:18px;margin-top:8px}
+footer{max-width:860px;margin:0 auto;padding:40px 24px 60px;color:var(--mute);font-size:13px}
+@media print{.barra,.volver,.acciones,.flot,.navpag{display:none}.portada{min-height:auto}.pag{display:block!important}main section.sec{min-height:0;break-before:page}}
+</style></head><body>
+<div class="barra"><b>Guffo Seguridad</b><span>Estudio base para entrar a México</span><a href="#indice">↑ Índice</a></div>
+<header class="portada pag" id="portada"><div class="in">
+<div class="ceja">Línea de dotación y EPP · México</div>
+<h1>Guffo Seguridad: <em>la bota que no cansa</em>, hecha en León</h1>
+<p class="sub">Estudio base para entrar al mercado mexicano de calzado de seguridad, con el mapa de referentes por país.</p>
+<div class="fotos">{{PORTADA}}</div>
+<div class="meta">José Calderón · Integra Supply · 14 de diciembre de 2026 · documento de trabajo</div>
+<a class="ir" href="#indice">Ver el índice</a>
+</div></header>
+<nav class="indice pag" id="indice"><h2>Índice</h2><p>Tres planes. Oprima un plan para desplegar su temario.</p>{{TOC}}</nav>
+<main>
+{{BODY}}
+</main>
+<footer>Guffo Seguridad · documento de trabajo. Los precios y las fuentes están en cada sección.</footer>
+<a class="flot" id="flot" href="#indice" aria-label="Volver al índice">↑ Volver al índice</a>
+<!--DATOS-->
+<script>(function(){
+var f=document.getElementById("flot"),secs=[].slice.call(document.querySelectorAll("main section.sec")),grupos=[].slice.call(document.querySelectorAll(".indice details.grupo"));
+secs.forEach(function(s){s.classList.add("pag")});
+grupos.forEach(function(d){d.addEventListener("toggle",function(){if(d.open)grupos.forEach(function(o){if(o!==d)o.open=false})})});
+function tit(s){return s.querySelector("h2").textContent}
+secs.forEach(function(s,i){var n=document.createElement("div");n.className="navpag";var p=secs[i-1],q=secs[i+1],x="";
+ if(p)x+='<a href="#'+p.id+'"><small>← Anterior</small>'+tit(p)+'</a>';x+='<a class="idx" href="#indice">↑ Volver al índice</a>';
+ if(q)x+='<a class="sig" href="#'+q.id+'"><small>Siguiente →</small>'+tit(q)+'</a>';n.innerHTML=x;s.appendChild(n)});
+function ir(){var id=(location.hash||"").slice(1)||"portada",el=document.getElementById(id);
+ if(el&&!el.classList.contains("pag")){var s=el.closest?el.closest(".pag"):null;if(s){mostrar(s);el.scrollIntoView();return}}
+ if(!el||!el.classList.contains("pag"))el=document.getElementById("portada");mostrar(el);window.scrollTo({top:0,left:0,behavior:"instant"})}
+function mostrar(el){[].forEach.call(document.querySelectorAll(".pag"),function(p){p.classList.toggle("activa",p===el)});
+ f.classList.toggle("ver",el.id!=="indice"&&el.id!=="portada");
+ if(el.id==="indice"&&ultimo){var g=ultimo.dataset.plan==="1"?0:ultimo.id==="plan-canales"?1:2;grupos.forEach(function(d,i){d.open=i===g})}
+ if(el.classList.contains("sec"))ultimo=el}
+var ultimo=null;window.addEventListener("hashchange",ir);ir()})();</script>
+<script>{{JS}}</script>
+</body></html>

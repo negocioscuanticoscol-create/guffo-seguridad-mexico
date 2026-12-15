@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guffo Seguridad · Estudio base para entrar a México</title>
+<style>
+:root{--ink:#1c2126;--mute:#6b7680;--line:#e3e6e9;--bg:#f6f5f2;--card:#fff;--acc:#d9540b;--acc-soft:#fdeee4;--ok:#1f7a4d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--acc)}
+.barra{position:sticky;top:0;z-index:5;background:rgba(28,33,38,.96);color:#fff;padding:9px 20px;display:flex;gap:16px;align-items:center;font-size:13.5px}
+.barra b{font-weight:650}.barra a{color:#fff;text-decoration:none;margin-left:auto;background:var(--acc);padding:6px 16px;border-radius:999px;font-weight:700}
+.portada{background:var(--ink);color:#fff;padding:9vh 24px 7vh;min-height:88vh;display:flex;flex-direction:column;justify-content:center}
+.portada .in{max-width:1000px;margin:0 auto;width:100%}
+.ceja{color:#ffb287;letter-spacing:.16em;text-transform:uppercase;font-size:12.5px;font-weight:600}
+.portada h1{font-size:clamp(34px,6.4vw,68px);line-height:1.03;letter-spacing:-.025em;margin:14px 0 16px;text-wrap:balance}
+.portada h1 em{font-style:normal;color:var(--acc)}
+.portada p.sub{font-size:clamp(16px,2.1vw,20px);color:#c9d0d6;max-width:46ch;margin:0 0 28px}
+.fotos{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 28px}.fotos img{width:104px;height:104px;object-fit:cover;border-radius:12px;background:#fff}
+.meta{font-size:13.5px;color:#9aa5ae}.ir{display:inline-block;margin-top:22px;background:var(--acc);color:#fff;text-decoration:none;padding:11px 20px;border-radius:999px;font-weight:600}
+.indice{max-width:1000px;margin:0 auto;padding:56px 24px 24px}
+.indice h2{font-size:28px;margin:0 0 6px;letter-spacing:-.01em}.indice p{color:var(--mute);margin:0 0 20px}
+.indice ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+.indice a{display:flex;gap:12px;align-items:baseline;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 15px;text-decoration:none;color:var(--ink);font-weight:560}
+.indice li.dest{grid-column:1/-1}.indice li.dest a{background:var(--acc);border-color:var(--acc);color:#fff;font-size:19px;font-weight:700;padding:18px 18px;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}.indice li.dest a span{color:#fff;font-size:15px}.indice li.dest em{margin-left:auto;font-style:normal;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;background:#fff;color:var(--acc);border-radius:999px;padding:4px 10px;text-decoration:none;display:inline-block}
+.dol h4{margin:14px 0 4px;font-size:15px}.dol h4:first-child{margin-top:0}.dol ul{margin:0 0 6px;padding-left:18px;font-size:14px}.dol li{margin:3px 0}.dol b{font-weight:650}
+details.grupo{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:0 0 12px;overflow:hidden}details.grupo[open]{border-color:var(--ink)}details.grupo>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding:20px 22px}details.grupo>summary::-webkit-details-marker{display:none}details.grupo>summary::before{display:none!important;content:none!important}details.grupo>summary::after{content:'+';margin-left:auto;font-size:26px;line-height:1;color:var(--acc);font-weight:400}details.grupo[open]>summary::after{content:'–'}details.grupo>summary:hover{background:#faf9f6}.grupo b{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--acc);border-radius:999px;padding:5px 11px;white-space:nowrap}.grupo h3{margin:0;font-size:20px;letter-spacing:-.01em}.grupo i{font-style:normal;font-size:13px;color:var(--mute);white-space:nowrap}details.grupo>ol{padding:4px 18px 20px}@media(max-width:640px){details.grupo>summary{flex-wrap:wrap;gap:8px}.grupo i{width:100%}details.grupo>summary::after{position:absolute;right:38px}}.indice a.porhacer{border-style:dashed;color:var(--mute);font-weight:500;max-width:420px}.plan-sep{max-width:1000px;margin:0 auto;padding:48px 24px 0}.plan-sep div{background:var(--ink);color:#fff;border-radius:14px;padding:22px 24px}.plan-sep b{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#f3a676}.plan-sep h2{margin:4px 0 0;font-size:26px}
+.pag{display:none}.pag.activa{display:block}header.portada.pag.activa{display:flex}main section.sec{min-height:calc(100vh - 140px);padding-top:40px}.navpag{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:44px;padding-top:20px;border-top:1px solid var(--line)}.navpag a{display:inline-block;text-decoration:none;font-weight:700;font-size:15px;padding:11px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}.navpag a.idx{background:var(--acc);border-color:var(--acc);color:#fff}.navpag a.sig{margin-left:auto}.navpag a small{display:block;font-weight:500;font-size:11.5px;color:var(--mute)}
+.indice a:hover{border-color:var(--acc)}.indice a span{color:var(--acc);font-variant-numeric:tabular-nums;font-size:13px;font-weight:700}
+.sec{max-width:860px;margin:0 auto;padding:64px 24px 8px;scroll-margin-top:44px}.sec.wide{max-width:1240px}
+.num{color:var(--acc);font-weight:700;font-size:13px;letter-spacing:.1em;margin:0}
+.sec h2{font-size:clamp(26px,3.6vw,36px);line-height:1.12;letter-spacing:-.015em;margin:4px 0 18px;text-wrap:balance}
+.sec h3{font-size:18px;margin:30px 0 8px}
+.fig{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#fff;margin:8px 0}
+.scroll{overflow-x:auto;margin:14px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+th,td{text-align:left;padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:12.5px;color:var(--mute);font-weight:650;background:#fafafa}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}tr:last-child td{border-bottom:0}
+.thumb{width:56px;height:56px;border-radius:8px;object-fit:cover;background:#eef0f2;display:block}
+.volver{margin:30px 0 0}.volver a{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:11px 20px;border-radius:999px}.volver a:hover,.flot:hover,.barra a:hover{filter:brightness(1.08)}
+.flot{position:fixed;right:18px;bottom:18px;z-index:9;background:var(--acc);color:#fff;text-decoration:none;font-weight:800;font-size:16px;padding:14px 22px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.28);border:2px solid #fff;opacity:0;pointer-events:none;transition:opacity .2s}.flot.ver{opacity:1;pointer-events:auto}
+@media(max-width:600px){.flot{right:12px;bottom:12px;padding:13px 18px}}
+.tabs{display:flex;gap:8px;margin:14px 0;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:var(--card);padding:7px 14px;border-radius:999px;font:inherit;font-size:14.5px;cursor:pointer;color:var(--ink)}
+.tab[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.mapa{display:grid;grid-template-columns:1fr;gap:16px;font-size:15px;line-height:1.45}
+@media(max-width:900px){.mapa{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}.panel h3{margin:0 0 4px;font-size:15px}
+.hint{color:var(--mute);font-size:13px;margin:0 0 10px}
+details{border-top:1px solid var(--line)}details:first-of-type{border-top:0}
+summary{cursor:pointer;padding:10px 2px;list-style:none;display:flex;align-items:center;gap:8px}summary::-webkit-details-marker{display:none}
+summary::before{content:"▸";color:var(--mute);width:12px;display:inline-block;transition:transform .12s}details[open]>summary::before{transform:rotate(90deg)}
+.pais>summary{font-weight:700;font-size:17px;padding:12px 2px}.tipo{margin-left:18px}.tipo>summary{font-weight:650}.est h4{margin:16px 0 2px;font-size:15px}.est:first-child h4{margin-top:0}.marca{margin-left:20px}.marca>summary{padding:7px 2px}
+.count{margin-left:auto;font-size:12px;color:var(--mute);font-weight:400;white-space:nowrap}.count.on{color:var(--ok);font-weight:600}
+.modelo{display:grid;grid-template-columns:52px 1fr auto auto;gap:10px;align-items:center;margin:0 0 6px 40px;padding:8px 10px;border:1px solid var(--line);border-radius:10px}
+.modelo.g{border-color:var(--ok)}.modelo.p{border-color:var(--acc);background:var(--acc-soft)}
+.checks{display:flex;flex-direction:column;gap:5px}.chk{display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:4px 10px 4px 6px;cursor:pointer;white-space:nowrap;background:var(--card)}.chk input{width:16px;height:16px;margin:0}.chk.cg input{accent-color:var(--ok)}.chk.cp input{accent-color:var(--acc)}.chk.cg.on{border-color:var(--ok);color:var(--ok)}.chk.cp.on{border-color:var(--acc);background:var(--acc);color:#fff}
+.dolor{display:block;font-size:12px;color:var(--mute);margin:0 0 8px 40px}.modelo .dolor{grid-column:1/-1;margin:0}.dolor span{display:block;font-weight:600;margin-bottom:3px}.dolor textarea{width:100%;box-sizing:border-box;font:inherit;font-size:13px;color:var(--ink);border:1px dashed var(--line);border-radius:8px;padding:6px 8px;resize:vertical;background:var(--card)}.dolor textarea:focus{outline:2px solid var(--acc);border-style:solid}table.matriz .dd{margin-top:4px;color:#a33;font-size:12px}
+table.cob{font-size:12px}table.cob th{font-size:11px;white-space:nowrap;padding:6px 5px}table.cob td{text-align:center;padding:5px;color:var(--mute)}table.cob td.tt{text-align:left;font-weight:600;color:var(--ink);white-space:nowrap}table.cob td.si{color:var(--ok);font-size:15px}table.cob td.quiza{font-size:14px}.cuadro>summary{color:var(--acc)}
+.busca{font-style:italic}
+.panel.plan{border:2px solid var(--acc)}table.matriz td{vertical-align:top;min-width:120px;font-size:12.5px}table.matriz td.tt{font-weight:650}table.matriz td.vac{color:var(--mute)}table.matriz td.esplan{background:var(--acc-soft);box-shadow:inset 3px 0 0 var(--acc)}table.matriz small{color:var(--mute)}
+@media(max-width:640px){.modelo{grid-template-columns:52px 1fr;margin-left:12px}.modelo .precio{grid-column:2}.checks{grid-column:1/-1;flex-direction:row}}
+
+.modelo .thumb{width:52px;height:52px}.nofoto{display:flex;align-items:center;justify-content:center;font-size:10px;color:var(--mute);text-align:center;line-height:1.1}
+.mn{font-weight:600}.mm{font-size:12.5px;color:var(--mute)}.mm a{color:inherit}
+.precio{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.precio small{display:block;color:var(--mute)}
+.vacio{margin:0 0 10px 20px;color:var(--mute);font-size:13px}
+.panel table{border:0;font-size:13.5px}.panel th{background:none}tr.falta td{color:var(--mute)}
+.acciones{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+button.b{border:1px solid var(--line);background:var(--card);padding:8px 12px;border-radius:8px;font:inherit;font-size:14px;cursor:pointer}button.b.p{background:var(--acc);border-color:var(--acc);color:#fff}
+.resumen{display:flex;gap:18px;flex-wrap:wrap;margin:6px 0 12px}.resumen div{font-size:12.5px;color:var(--mute)}.resumen b{display:block;font-size:19px;color:var(--ink)}
+#aviso{font-size:12.5px;color:var(--ok);min-height:18px;margin-top:8px}
+footer{max-width:860px;margin:0 auto;padding:40px 24px 60px;color:var(--mute);font-size:13px}
+@media print{.barra,.volver,.acciones,.flot,.navpag{display:none}.portada{min-height:auto}.pag{display:block!important}main section.sec{min-height:0;break-before:page}}
+</style></head><body>
+<div class="barra"><b>Guffo Seguridad</b><span>Estudio base para entrar a México</span><a href="#indice">↑ Índice</a></div>
+<header class="portada pag" id="portada"><div class="in">
+<div class="ceja">Línea de dotación y EPP · México</div>
+<h1>Guffo Seguridad: <em>la bota que no cansa</em>, hecha en León</h1>
+<p class="sub">Estudio base para entrar al mercado mexicano de calzado de seguridad, con el mapa de referentes por país.</p>
+<div class="fotos"><img src="imagenes/alpaca-soldador.jpg" alt=""><img src="imagenes/alpaca-ingeniero.jpg" alt=""><img src="imagenes/alpaca-operario-822.jpg" alt=""><img src="imagenes/kondor-blanca.jpg" alt=""><img src="imagenes/croydon-workman-amarilla.jpg" alt=""></div>
+<div class="meta">José Calderón · Integra Supply · 14 de diciembre de 2026 · documento de trabajo</div>
+<a class="ir" href="#indice">Ver el índice</a>
+</div></header>
+<nav class="indice pag" id="indice"><h2>Índice</h2><p>Tres planes. Oprima un plan para desplegar su temario.</p><details class="grupo"><summary><b>Plan 1</b><h3>Plan de negocio: definición de las referencias a trabajar</h3><i>18 puntos</i></summary><ol><li><a href="#tesis"><span>01</span>La tesis en una página</a></li><li><a href="#mexico"><span>02</span>Por qué México</a></li><li><a href="#arranque"><span>03</span>Con qué arrancamos</a></li><li><a href="#linea"><span>04</span>Nuestra línea</a></li><li><a href="#glosario"><span>05</span>Cómo se busca cada referencia en cada país</a></li><li><a href="#colombia"><span>06</span>Colombia: el punto de partida</a></li><li><a href="#competencia"><span>07</span>México: contra quién competimos</a></li><li><a href="#eeuu"><span>08</span>Referentes de Estados Unidos</a></li><li><a href="#europa"><span>09</span>Referentes de Europa</a></li><li><a href="#torta"><span>10</span>La torta: una bota para cada trabajo</a></li><li><a href="#concepto"><span>11</span>Un color, una tecnología</a></li><li><a href="#normas"><span>12</span>Normas: la llave de entrada</a></li><li><a href="#leon"><span>13</span>León y la puerta a Estados Unidos</a></li><li><a href="#diferenciales"><span>14</span>Diferenciales para entrar</a></li><li><a href="#dolores"><span>15</span>Dolores por mapa</a></li><li class=dest><a href="#mapa"><span>16</span>Mapa de referentes<em>El más importante</em></a></li><li><a href="#pendientes"><span>17</span>Lo que falta definir</a></li><li><a href="#fuentes"><span>18</span>Fuentes y límites</a></li></ol></details><details class="grupo"><summary><b>Plan 2</b><h3>Plan de estructuración de canales</h3><i>Temario por construir</i></summary><ol><li><a class="porhacer" href="#plan-canales">Temario por construir. Sale cuando cerremos el plan 1.</a></li></ol></details><details class="grupo"><summary><b>Plan 3</b><h3>Plan de ventas y escalamiento de ventas</h3><i>Temario por construir</i></summary><ol><li><a class="porhacer" href="#plan-ventas">Temario por construir. Sale después del plan de canales.</a></li></ol></details></nav>
+<main>
+<section id="tesis" class="sec" data-plan="1"><p class="num">Plan 1 · tema 01 de 18</p><h2>La tesis en una página</h2><p>Guffo ya probó en México que se puede vender calzado por internet atacando un dolor concreto de una población concreta. La apuesta es repetir esa fórmula en un mercado donde la compra no es un gusto sino una obligación: el calzado de seguridad y dotación.</p>
+<ol>
+<li><strong>Partir la torta.</strong> Dividir el mercado por tipo de trabajo y escoger en cuál entramos primero.</li>
+<li><strong>Un solo color, una sola tecnología.</strong> Una bota que se reconozca de lejos y una promesa técnica que se explique en una frase.</li>
+<li><strong>Maquilar en León con marca propia.</strong> No se monta fábrica: se busca un proveedor que ya tenga la certificación mexicana y capacidad ociosa.</li>
+<li><strong>Usar León como trampolín a Estados Unidos.</strong> El mismo producto, con la norma americana.</li>
+</ol>
+<p><img alt="La ruta en cuatro pasos" src="imagenes/ruta.png" class="fig" /></p></section>
+<section id="mexico" class="sec" data-plan="1"><p class="num">Plan 1 · tema 02 de 18</p><h2>Por qué México</h2><p><strong>1. El comprador está obligado a comprar.</strong> La ley obliga al patrón a entregar el equipo de protección según el riesgo de cada puesto. La <a target="_blank" rel="noopener" href="https://www.hklaw.com/es/insights/publications/2025/04/nuevas-obligaciones-sobre-equipo-de-proteccion-personal">NOM-017-STPS-2024</a> entró en vigor a finales de septiembre de 2025, así que las empresas están revisando su dotación.</p>
+<p><strong>2. La base de trabajadores formales está en récord.</strong> El IMSS cerró noviembre de 2026 con <a target="_blank" rel="noopener" href="https://www.imss.gob.mx/node/113030">23,2 millones de puestos afiliados</a>.</p>
+<p><strong>3. El calzado asiático entra caro.</strong> México protege su industria con aranceles altos y cuotas compensatorias al calzado chino. El dato exacto por fracción lo confirma un agente aduanal.</p>
+<p><strong>4. El canal en línea ya existe.</strong> Mercado Libre México lista <a target="_blank" rel="noopener" href="https://listado.mercadolibre.com.mx/zapato-industrial-con-casquillo">más de 5.400 publicaciones</a> solo para "zapato industrial con casquillo".</p>
+<p><strong>5. Guffo ya abrió el camino.</strong> Hay marca, operación de dropshipping, pauta y aprendizaje.</p>
+<h3>Cuánto vale el mercado</h3>
+<p>No hay cifra oficial y los informes privados no coinciden. Sirven solo como orden de magnitud.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Qué mide</th>
+<th>Cifra</th>
+<th>Fuente</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Calzado de seguridad en México, 2025</td>
+<td>USD 174 millones, creciendo 6,4 % anual</td>
+<td><a target="_blank" rel="noopener" href="https://deepmarketinsights.com/vista/insights/safety-shoes-market/mexico">Deep Market Insights</a></td>
+</tr>
+<tr>
+<td>Todo el EPP en México, 2025</td>
+<td>USD 1.310 millones</td>
+<td><a target="_blank" rel="noopener" href="https://www.researchandmarkets.com/reports/6245558/mexico-personal-protective-equipment-market">IMARC</a></td>
+</tr>
+<tr>
+<td>Calzado de protección en América Latina, 2025</td>
+<td>USD 707 millones</td>
+<td><a target="_blank" rel="noopener" href="https://www.informesdeexpertos.com/informes/mercado-latinoamericano-de-calzado-de-seguridad-industrial">Informes de Expertos</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3>Cuántas botas recibe un trabajador al año</h3>
+<p>La norma mexicana no fija un número: exige reponer el equipo cuando deja de proteger. En el sector se habla de uno a dos pares al año; es un dato sin verificar que hay que validar con distribuidores, porque define el tamaño del mercado en pares.</p></section>
+<section id="arranque" class="sec" data-plan="1"><p class="num">Plan 1 · tema 03 de 18</p><h2>Con qué arrancamos</h2><div class="scroll"><table>
+<thead>
+<tr>
+<th>Fortaleza</th>
+<th>Qué es hoy</th>
+<th>Cómo se usa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Guffo: marca y máquina de venta</strong></td>
+<td><a target="_blank" rel="noopener" href="https://guffo.com.mx/">guffo.com.mx</a> vende 4 modelos de tenis ergonómicos a $949 MXN, con envío gratis</td>
+<td>La misma fórmula: pocos modelos, un dolor claro, precio único</td>
+</tr>
+<tr>
+<td><strong>El dolor que Guffo ya sabe vender</strong></td>
+<td>Cansancio y dolor de pies</td>
+<td>"La bota de seguridad que no cansa"</td>
+</tr>
+<tr>
+<td><strong>27 años de José en calzado de seguridad</strong></td>
+<td>Construcción, materiales, certificación, precios por canal</td>
+<td>Especificación técnica y canal empresa</td>
+</tr>
+<tr>
+<td><strong>León como base</strong></td>
+<td>Guanajuato fabrica cerca del 75 % del calzado de México</td>
+<td>Proveedor, insumos y laboratorios en un mismo lugar</td>
+</tr>
+</tbody>
+</table></div>
+<h3>El caso que prueba el modelo: Brunt</h3>
+<p><a target="_blank" rel="noopener" href="https://www.shopify.com/es-es/case-studies/brunt-workwear">Brunt Workwear</a> arrancó en 2020 vendiendo solo por internet con cuatro modelos de bota. En su sexto año pasó de USD 300 millones en ventas.</p>
+<ul>
+<li><strong>El inventario manda.</strong> En su primer año completo solo tuvo todas las tallas disponibles <a target="_blank" rel="noopener" href="https://retailbrew.com/stories/2022/02/25/dtc-company-brunt-gets-to-work-with-usd20-million-in-funding">11 días</a>.</li>
+<li><strong>Internet no alcanza solo.</strong> Más de la mitad de sus clientes quería probarse la bota, y en 2024 <a target="_blank" rel="noopener" href="https://www.modernretail.co/operations/brunt-enters-wholesale-through-23-retail-partners/">entró a tiendas</a>.</li>
+</ul></section>
+<section id="linea" class="sec" data-plan="1"><p class="num">Plan 1 · tema 04 de 18</p><h2>Nuestra línea</h2><p>Once referencias. La suela es la que definió José; el material de capellada sale de los referentes de Colombia.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Referencia</th>
+<th>Suela</th>
+<th>Material de capellada</th>
+<th>Descripción corta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Soldador en cuero</td>
+<td>Caucho / EVA</td>
+<td>Cuero</td>
+<td>Bota sin cordones para soldadura y trabajo con chispa.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Soldador en microfibra</td>
+<td>Caucho / EVA</td>
+<td>Microfibra</td>
+<td>La misma bota de soldador, en material sintético.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Soldador caña media</td>
+<td>Por definir</td>
+<td>Por definir</td>
+<td>Bota de soldador de caña media.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Ingeniero gerente</td>
+<td>Bidensidad</td>
+<td>Cuero</td>
+<td>Bota de cuero con cordones para ingenieros y supervisores.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Ingeniero hiking</td>
+<td>Por definir</td>
+<td>Cuero tipo nobuck</td>
+<td>Bota tipo senderismo para ingenieros en campo.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Operario de construcción</td>
+<td>Monodensidad</td>
+<td>Microfibra</td>
+<td>Bota básica para obra.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Tenis de trabajo, una pieza</td>
+<td>Bidensidad</td>
+<td>Sintético grabado</td>
+<td>Tenis de seguridad con capellada de una sola pieza.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Bota de una pieza</td>
+<td>Por definir</td>
+<td>Tejido de poliéster con refuerzos</td>
+<td>Bota con capellada de una sola pieza, sellada por alta frecuencia.</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Agropecuaria</td>
+<td>Caucho</td>
+<td>Cuero</td>
+<td>Bota de cuero con suela de caucho para el campo.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Pantanera</td>
+<td>PVC</td>
+<td>PVC</td>
+<td>Bota de caña alta para agua y lodo.</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Bota blanca de alimentos</td>
+<td>Por definir</td>
+<td>Por definir</td>
+<td>Bota blanca para plantas de alimentos.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Esta es la lista que salimos a buscar en las redes de las marcas existentes. Con ella se arma el árbol, la estructura global y la búsqueda en México.</p></section>
+<section id="glosario" class="sec" data-plan="1"><p class="num">Plan 1 · tema 05 de 18</p><h2>Cómo se busca cada referencia en cada país</h2><p>Cada referencia tiene otro nombre en cada mercado. Estos son los términos con los que se busca en tiendas y redes de cada país.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Referencia</th>
+<th>México</th>
+<th>Estados Unidos</th>
+<th>Reino Unido</th>
+<th>Italia</th>
+<th>Alemania</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Soldador en cuero</td>
+<td>bota de soldador sin agujetas</td>
+<td>welding boots, met guard</td>
+<td>welders safety boots</td>
+<td>scarpe da saldatore S3 HRO</td>
+<td>Schweißerstiefel S3 HRO</td>
+</tr>
+<tr>
+<td>Soldador en microfibra</td>
+<td>bota de soldador sintética</td>
+<td>synthetic welding boots</td>
+<td>microfibre welders boots</td>
+<td>scarpa da saldatore in microfibra</td>
+<td>Schweißerschuh Mikrofaser</td>
+</tr>
+<tr>
+<td>Soldador caña media</td>
+<td>bota de soldador media caña (roper)</td>
+<td>pull-on wellington work boots, steel toe</td>
+<td>mid-leg foundry boots, rigger boots</td>
+<td>stivale da saldatore a mezza gamba</td>
+<td>Schweißerstiefel halbhoch, Gießerstiefel</td>
+</tr>
+<tr>
+<td>Ingeniero gerente</td>
+<td>bota industrial dieléctrica de piel</td>
+<td>6-inch leather work boots, safety toe</td>
+<td>leather safety boots S3</td>
+<td>scarpa antinfortunistica alta in pelle S3</td>
+<td>Sicherheitsstiefel Leder S3</td>
+</tr>
+<tr>
+<td>Ingeniero hiking</td>
+<td>bota tipo hiker con casquillo</td>
+<td>safety toe hiker</td>
+<td>safety hiker boots</td>
+<td>scarpa antinfortunistica da trekking</td>
+<td>Sicherheitsschuh im Trekkingstil</td>
+</tr>
+<tr>
+<td>Operario de construcción</td>
+<td>borceguí de obra con casquillo</td>
+<td>steel toe construction work boots</td>
+<td>site safety boots, chukka</td>
+<td>scarponcino da cantiere S3</td>
+<td>Bausicherheitsstiefel S3</td>
+</tr>
+<tr>
+<td>Tenis de trabajo, una pieza</td>
+<td>tenis de seguridad con casquillo, tejido</td>
+<td>knit safety toe work sneakers</td>
+<td>knit safety trainers</td>
+<td>scarpa antinfortunistica in maglia</td>
+<td>Sicherheitssneaker Strick</td>
+</tr>
+<tr>
+<td>Bota de una pieza</td>
+<td>bota tejida con casquillo</td>
+<td>knit mid work boots, safety toe</td>
+<td>knit safety boots</td>
+<td>scarpa antinfortunistica alta in tessuto</td>
+<td>Sicherheitsstiefel Strick, knöchelhoch</td>
+</tr>
+<tr>
+<td>Agropecuaria</td>
+<td>bota de campo, suela de hule</td>
+<td>farm and ranch work boots</td>
+<td>agricultural safety boots, dealer boots</td>
+<td>stivale da agricoltura in pelle</td>
+<td>Sicherheitsstiefel Landwirtschaft, Leder</td>
+</tr>
+<tr>
+<td>Pantanera</td>
+<td>bota de hule (PVC) con casquillo</td>
+<td>PVC knee boots, steel toe</td>
+<td>safety wellingtons S5</td>
+<td>stivale di sicurezza in PVC S5</td>
+<td>PVC-Sicherheitsstiefel S5</td>
+</tr>
+<tr>
+<td>Bota blanca de alimentos</td>
+<td>bota sanitaria blanca</td>
+<td>white food processing boots</td>
+<td>white food industry wellingtons S4</td>
+<td>stivale bianco alimentare S4</td>
+<td>weiße Sicherheitsstiefel Lebensmittel S4</td>
+</tr>
+</tbody>
+</table></div>
+<p>En Estados Unidos la bota de soldador de caña media equivale a la wellington sin cordones, que allá es la bota típica del soldador de tubería y del campo.</p></section>
+<section id="colombia" class="sec" data-plan="1"><p class="num">Plan 1 · tema 06 de 18</p><h2>Colombia: el punto de partida</h2><p>Los referentes que escogió José, con precio mayorista antes de IVA.</p>
+<div class="scroll"><table><thead><tr><th>Ref</th><th>Marca</th><th>Material</th><th>Foto</th><th class="n">COP</th><th class="n">USD</th></tr></thead><tbody><tr><td>Soldador en cuero · Soldador</td><td>Alpaca</td><td>Cuero</td><td><img class="thumb" src="imagenes/alpaca-soldador.jpg" alt="Alpaca Soldador" loading="lazy"></td><td class="n">90.000</td><td class="n">25,66</td></tr><tr><td>Soldador en microfibra · Soldador negra</td><td>Alpaca</td><td>Microfibra</td><td><img class="thumb" src="imagenes/alpaca-microfibra.jpg" alt="Alpaca Soldador negra" loading="lazy"></td><td class="n">80.000</td><td class="n">22,81</td></tr><tr><td>Ingeniero gerente · Ingeniero</td><td>Alpaca</td><td>Cuero amarillo</td><td><img class="thumb" src="imagenes/alpaca-ingeniero.jpg" alt="Alpaca Ingeniero" loading="lazy"></td><td class="n">85.000</td><td class="n">24,24</td></tr><tr><td>Ingeniero hiking · Hiker</td><td>Westland</td><td>Cuero tipo nobuck</td><td><img class="thumb" src="imagenes/westland-hiker.jpg" alt="Westland Hiker" loading="lazy"></td><td class="n">125.000</td><td class="n">35,64</td></tr><tr><td>Operario de construcción · Operario 822</td><td>Alpaca</td><td>Microfibra</td><td><img class="thumb" src="imagenes/alpaca-operario-822.jpg" alt="Alpaca Operario 822" loading="lazy"></td><td class="n">50.000</td><td class="n">14,26</td></tr><tr><td>Tenis de trabajo, una pieza · Tenis todo en uno</td><td>Robusta</td><td>Sintético grabado</td><td><img class="thumb" src="imagenes/robusta-tenis.jpg" alt="Robusta Tenis todo en uno" loading="lazy"></td><td class="n">68.000</td><td class="n">19,39</td></tr><tr><td>Bota de una pieza · Deportivo 680</td><td>Alpaca</td><td>Tejido de poliéster con refuerzos</td><td><img class="thumb" src="imagenes/alpaca-680.jpg" alt="Alpaca Deportivo 680" loading="lazy"></td><td class="n">55.000</td><td class="n">15,68</td></tr><tr><td>Agropecuaria · Agropecuaria</td><td>Kondor</td><td>Cuero, suela de caucho</td><td><img class="thumb" src="imagenes/kondor-agropecuaria.jpg" alt="Kondor Agropecuaria" loading="lazy"></td><td class="n">75.000</td><td class="n">21,39</td></tr><tr><td>Pantanera · Workman Oil Resistant amarilla</td><td>Croydon</td><td>PVC</td><td><img class="thumb" src="imagenes/croydon-workman-amarilla.jpg" alt="Croydon Workman Oil Resistant amarilla" loading="lazy"></td><td class="n">40.000</td><td class="n">11,41</td></tr><tr><td>Bota blanca de alimentos · Jumbo blanca</td><td>Kondor</td><td>Blanca</td><td><img class="thumb" src="imagenes/kondor-blanca.jpg" alt="Kondor Jumbo blanca" loading="lazy"></td><td class="n">52.000</td><td class="n">14,83</td></tr></tbody></table></div>
+<p>La ficha del Alpaca Deportivo 680 declara dielectricidad a 18 kV y puntera de 200 J y 15 kN. La NOM-113 pide 14 kV, 101,7 J y 11,135 kN: en papel pasa la norma mexicana, y falta probarlo en laboratorio de allá porque los métodos de ensayo no son idénticos.</p></section>
+<section id="competencia" class="sec" data-plan="1"><p class="num">Plan 1 · tema 07 de 18</p><h2>México: contra quién competimos</h2><p>No hay ranking público por ventas. Estas son las marcas más visibles en directorios y en Mercado Libre.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Tipo de competidor</th>
+<th>Marcas</th>
+<th>Cómo compiten</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Especializados con marca fuerte</strong></td>
+<td>Van Vien, Berrendo, Riverline, Comando, Cliff</td>
+<td>Catálogo amplio, certificación NOM, tienda oficial en Mercado Libre</td>
+</tr>
+<tr>
+<td><strong>Tradicionales de dotación</strong></td>
+<td>Duramax, Barretero, Calzado Veneto, Industrias Frick, Tony, Caribú</td>
+<td>Venta a empresa y gobierno por volumen</td>
+</tr>
+<tr>
+<td><strong>Marcas de ferretería</strong></td>
+<td>Truper, Urrea</td>
+<td>Ganan por distribución, no por producto</td>
+</tr>
+<tr>
+<td><strong>Licencias internacionales</strong></td>
+<td>CAT, Goodyear, Jeep, RAM</td>
+<td>Pagan regalía por un logo reconocido</td>
+</tr>
+</tbody>
+</table></div>
+<p><img alt="Escalera de precios en línea" src="imagenes/escalera.png" class="fig" /></p>
+<ul>
+<li><strong>El precio de Guffo cae en el hueco</strong> entre la genérica y la marca mexicana establecida.</li>
+<li><strong>"Dieléctrica" está en casi todos los títulos.</strong> En México no es un extra, es el piso.</li>
+<li><strong>Las palabras son otras.</strong> El cliente busca "casquillo" o "casco", no "puntera".</li>
+</ul>
+<h3>Marcas que venden bota de soldador</h3>
+<div class="scroll"><table><thead><tr><th>Ref</th><th>Marca</th><th>Material</th><th>Foto</th><th class="n">MXN</th><th class="n">USD</th></tr></thead><tbody><tr><td>Altas temperaturas, casquillo poliamida</td><td>Urrea</td><td></td><td></td><td class="n">1.549</td><td class="n">78,39</td></tr><tr><td>SPS Spark</td><td>Riverline</td><td>Piel</td><td></td><td class="n">1.385</td><td class="n">70,09</td></tr><tr><td>Blont, sin agujetas</td><td>Van Vien</td><td></td><td></td><td class="n">1.239</td><td class="n">62,71</td></tr><tr><td>Metatarsal altas temperaturas</td><td>Stronger Boots</td><td></td><td></td><td class="n">1.203</td><td class="n">60,88</td></tr><tr><td>Roper piel con casquillo</td><td>Tepozan</td><td>Piel</td><td></td><td class="n">1.050</td><td class="n">53,14</td></tr><tr><td>Petrolera tipo soldador</td><td>Sin marca</td><td>Piel</td><td></td><td class="n">980</td><td class="n">49,60</td></tr><tr><td>Roper soldador, casquillo de acero</td><td>Fish</td><td>Piel</td><td></td><td class="n">880</td><td class="n">44,54</td></tr><tr><td>5046, sin agujetas, dieléctrica</td><td>Cliff</td><td>Piel</td><td></td><td class="n">799</td><td class="n">40,44</td></tr><tr><td>Herrero 390, cosida</td><td>Sin marca clara</td><td>Piel</td><td></td><td class="n">779</td><td class="n">39,43</td></tr><tr><td>Casco soldador sin agujeta</td><td>Riffs</td><td>Piel</td><td></td><td class="n">722</td><td class="n">36,54</td></tr><tr><td>Sin agujetas, ligera</td><td>Shadow</td><td>Piel</td><td></td><td class="n">629</td><td class="n">31,83</td></tr><tr><td>508 con polaina</td><td>Triples</td><td></td><td></td><td class="n">—</td><td class="n">—</td></tr><tr><td>Botín sin agujetas para soldadura</td><td>Berrendo</td><td>Piel</td><td></td><td class="n">—</td><td class="n">—</td></tr><tr><td>Soldador dieléctrica</td><td>Ribers</td><td>Piel</td><td></td><td class="n">—</td><td class="n">—</td></tr></tbody></table></div>
+<p>Ninguna es de microfibra. Hay dos pisos de precio: las marcas reconocidas entre USD 63 y USD 78, y un bloque de marcas pequeñas entre USD 32 y USD 54.</p></section>
+<section id="eeuu" class="sec" data-plan="1"><p class="num">Plan 1 · tema 08 de 18</p><h2>Referentes de Estados Unidos</h2><div class="scroll"><table>
+<thead>
+<tr>
+<th>Jugada</th>
+<th>Marcas</th>
+<th>Qué enseñan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Una tecnología con nombre propio</strong></td>
+<td>Timberland PRO, Wolverine, KEEN Utility</td>
+<td>El cliente pide la tecnología por su nombre</td>
+</tr>
+<tr>
+<td><strong>Herencia y oficio</strong></td>
+<td>Red Wing, Danner, Georgia Boot, Rocky Brands</td>
+<td>Bota cosida, hecha para durar</td>
+</tr>
+<tr>
+<td><strong>Licencia de marca industrial</strong></td>
+<td>Caterpillar</td>
+<td>Un color y un símbolo que se reconocen de lejos</td>
+</tr>
+<tr>
+<td><strong>Comodidad de tenis</strong></td>
+<td>Skechers Work, Reebok</td>
+<td>El terreno más cercano a Guffo</td>
+</tr>
+<tr>
+<td><strong>Venta directa por internet</strong></td>
+<td>Brunt</td>
+<td>El modelo a replicar</td>
+</tr>
+</tbody>
+</table></div>
+<p>Precios vistos: Timberland PRO Pit Boss USD 144,95; Wolverine Floorhand USD 129,99; Caterpillar Second Shift USD 114,95; Red Wing King Toe USD 254,99; KEEN Cincinnati USD 194,95.</p></section>
+<section id="europa" class="sec" data-plan="1"><p class="num">Plan 1 · tema 09 de 18</p><h2>Referentes de Europa</h2><div class="scroll"><table>
+<thead>
+<tr>
+<th>País</th>
+<th>Marcas</th>
+<th>Qué las distingue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Italia</strong></td>
+<td>U-Power, Cofra, Diadora Utility, Sixton Peak, Giasco</td>
+<td>Diseño y ligereza. U-Power construyó su marca sobre un color y una suela con retorno de energía</td>
+</tr>
+<tr>
+<td><strong>Alemania</strong></td>
+<td>Uvex, Elten, Haix, Steitz Secura, Atlas, Puma Safety</td>
+<td>Ergonomía e ingeniería; hormas por ancho</td>
+</tr>
+<tr>
+<td><strong>Reino Unido</strong></td>
+<td>Portwest, Amblers, Dunlop, V12, Dr. Martens</td>
+<td>Volumen y precio; Dunlop es el referente en bota inyectada</td>
+</tr>
+</tbody>
+</table></div>
+<p>Precios vistos: U-Power RedLion Point EUR 108,10; Cofra Monti EUR 54,90; Diadora Glove Low EUR 120,90; uvex 1 G2 EUR 107,99; Elten Maddox EUR 80,36; Dunlop Purofort GBP 69,98; Portwest Steelite GBP 10,35.</p></section>
+<section id="torta" class="sec" data-plan="1"><p class="num">Plan 1 · tema 10 de 18</p><h2>La torta: una bota para cada trabajo</h2><p><img alt="La torta por tipo de trabajo" src="imagenes/torta.png" class="fig" /></p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Porción</th>
+<th>Bota que pide</th>
+<th>Quién compra</th>
+<th>Encaje con Guffo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Logística y almacén</strong></td>
+<td>Tenis de seguridad liviano</td>
+<td>Empresa y el propio trabajador</td>
+<td>Alto</td>
+</tr>
+<tr>
+<td><strong>Manufactura ligera y maquila</strong></td>
+<td>Zapato liviano, antiestático</td>
+<td>Empresa, por contrato</td>
+<td>Alto</td>
+</tr>
+<tr>
+<td><strong>Mantenimiento y electricistas</strong></td>
+<td>Borceguí dieléctrico</td>
+<td>Trabajador y contratista, en línea</td>
+<td>Alto</td>
+</tr>
+<tr>
+<td><strong>Construcción</strong></td>
+<td>Borceguí resistente</td>
+<td>Contratista y ferretería</td>
+<td>Medio</td>
+</tr>
+<tr>
+<td><strong>Soldadura y metalmecánica</strong></td>
+<td>Bota sin agujetas</td>
+<td>Taller e independiente</td>
+<td>Medio</td>
+</tr>
+<tr>
+<td><strong>Petróleo, gas y minería</strong></td>
+<td>Bota alta, metatarsal</td>
+<td>Licitación</td>
+<td>Bajo al inicio</td>
+</tr>
+<tr>
+<td><strong>Alimentos y agro</strong></td>
+<td>PVC o poliuretano</td>
+<td>Empresa, por volumen</td>
+<td>Bajo</td>
+</tr>
+</tbody>
+</table></div>
+<p>La priorización es una hipótesis: falta el tamaño en pares de cada porción.</p></section>
+<section id="concepto" class="sec" data-plan="1"><p class="num">Plan 1 · tema 11 de 18</p><h2>Un color, una tecnología</h2><p>La competencia mexicana vende decenas de modelos en café y negro. La propuesta es lo contrario.</p>
+<p><strong>Un solo color.</strong> El amarillo de CAT y JCB, el rojo de U-Power, el trigo de Timberland. Funciona mejor como acento fijo (suela, casquillo, costura) sobre un cuerpo sufrido.</p>
+<p><strong>Una sola tecnología.</strong> Tres candidatas:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Candidata</th>
+<th>A favor</th>
+<th>En contra</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Suela de retorno de energía</strong></td>
+<td>Se siente al primer paso</td>
+<td>Material importado, sube el costo</td>
+</tr>
+<tr>
+<td><strong>Horma ancha con casquillo amplio</strong></td>
+<td>Casi nadie lo ofrece en México</td>
+<td>Exige horma y casquillo propios</td>
+</tr>
+<tr>
+<td><strong>Plantilla ortopédica de podólogo</strong></td>
+<td>Usa lo que Guffo ya tiene</td>
+<td>Es lo más fácil de copiar</td>
+</tr>
+</tbody>
+</table></div></section>
+<section id="normas" class="sec" data-plan="1"><p class="num">Plan 1 · tema 12 de 18</p><h2>Normas: la llave de entrada</h2><h3>México: NOM-113-STPS-2009</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Prueba</th>
+<th>Qué exige</th>
+<th>Tipo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Golpe en puntera</strong></td>
+<td>Impacto de 101,7 J; claro interior mínimo de 13,0 mm en talla 27</td>
+<td>II</td>
+</tr>
+<tr>
+<td><strong>Compresión en puntera</strong></td>
+<td>Carga de 11,135 kN</td>
+<td>II</td>
+</tr>
+<tr>
+<td><strong>Dielectricidad</strong></td>
+<td>14.000 V a 60 Hz durante 1 minuto, fuga máxima de 1,0 mA, zapato completo</td>
+<td>III</td>
+</tr>
+<tr>
+<td><strong>Abrasión</strong></td>
+<td>La norma no trae prueba de abrasión de suela en el texto revisado; se demuestra aparte en laboratorio</td>
+<td>(no aplica)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Certifica un organismo de certificación de producto; en León el referente es CIATEC. Vigencia: un año con pruebas periódicas, tres con sistema de calidad certificado. Texto oficial: <a target="_blank" rel="noopener" href="https://www.gob.mx/cms/uploads/attachment/file/680175/NOM-113-STPS-2009.pdf">NOM-113-STPS-2009</a>.</p>
+<h3>Estados Unidos: ASTM F2413</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Marca en la etiqueta</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I/75 y C/75</td>
+<td>Impacto de 75 libras-pie y compresión de 2.500 libras</td>
+</tr>
+<tr>
+<td>EH</td>
+<td>Riesgo eléctrico</td>
+</tr>
+<tr>
+<td>PR</td>
+<td>Resistencia a la perforación</td>
+</tr>
+<tr>
+<td>Mt</td>
+<td>Protección metatarsal</td>
+</tr>
+</tbody>
+</table></div></section>
+<section id="leon" class="sec" data-plan="1"><p class="num">Plan 1 · tema 13 de 18</p><h2>León y la puerta a Estados Unidos</h2><ul>
+<li><strong>Concentra la industria.</strong> Guanajuato produce cerca del <a target="_blank" rel="noopener" href="https://www.liderempresarial.com/asi-es-el-mapa-de-la-industria-del-calzado-en-guanajuato/">75 % del calzado de México</a>.</li>
+<li><strong>Tiene capacidad ociosa.</strong> A comienzos de 2026 operaba al 48,5 % de su capacidad. Eso es poder de negociación.</li>
+<li><strong>Ya exporta.</strong> Alrededor del <a target="_blank" rel="noopener" href="https://www.cronica.com.mx/nacional/2025/07/22/se-dispara-2000-contrabando-de-zapato-de-origen-asiatico-32-millones-en-los-ultimos-anos/">80 % de la exportación va a Estados Unidos</a>.</li>
+</ul>
+<p>Desde el 24 de julio de 2026 Estados Unidos aplica un <a target="_blank" rel="noopener" href="https://eilantrade.com/reglas-de-origen-t-mec/">arancel adicional de 10 %</a> del que quedan exentos los productos con origen T-MEC. Para que la bota califique no basta con ensamblarla en León: lo debe confirmar un agente aduanal con la lista real de materiales.</p></section>
+<section id="diferenciales" class="sec" data-plan="1"><p class="num">Plan 1 · tema 14 de 18</p><h2>Diferenciales para entrar</h2><div class="scroll"><table>
+<thead>
+<tr>
+<th>Diferencial</th>
+<th>Qué hace la competencia</th>
+<th>Qué haríamos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Línea corta</strong></td>
+<td>Decenas de modelos</td>
+<td>Pocos modelos sobre una suela y un casquillo</td>
+</tr>
+<tr>
+<td><strong>Identidad visual</strong></td>
+<td>Café y negro</td>
+<td>Un color propio</td>
+</tr>
+<tr>
+<td><strong>Una promesa técnica</strong></td>
+<td>Listas de atributos</td>
+<td>Una tecnología con nombre</td>
+</tr>
+<tr>
+<td><strong>Venta directa con pauta</strong></td>
+<td>Dependen de distribuidores</td>
+<td>La máquina de adquisición de Guffo</td>
+</tr>
+<tr>
+<td><strong>Disponibilidad por talla</strong></td>
+<td>Quiebres frecuentes</td>
+<td>Inventario profundo en pocos modelos</td>
+</tr>
+<tr>
+<td><strong>Canal empresa</strong></td>
+<td>Las marcas de internet no venden dotación</td>
+<td>La experiencia de José</td>
+</tr>
+<tr>
+<td><strong>Doble norma</strong></td>
+<td>Solo México</td>
+<td>NOM-113 y ASTM F2413</td>
+</tr>
+</tbody>
+</table></div></section>
+<section id="dolores" class="sec" data-plan="1"><p class="num">Plan 1 · tema 15 de 18</p><h2>Dolores por mapa</h2><p>Los dolores son las quejas que la gente deja en redes y reseñas sobre cada marca y cada modelo. Se anotan en el árbol del mapa, y aquí se juntan por país para ver qué le duele a cada mercado y qué debe resolver nuestra bota.</p>
+<div class="panel"><div id="lista-dolores"></div></div><p class="hint">Se llena solo con lo que se anote en el <a href="#mapa">mapa de referentes</a>.</p></section>
+<section id="mapa" class="sec wide" data-plan="1"><p class="num">Plan 1 · tema 16 de 18</p><h2>Mapa de referentes</h2><p>El árbol empieza por país. En cada modelo hay dos casillas. <strong>Global</strong> marca el mejor modelo de ese país para ese tipo de bota. <strong>Plan México</strong> marca el referente único de ese tipo, el que vamos a buscar con proveeduría; solo puede haber uno por tipo entre todos los países. Cada país abre con un <strong>cuadro de marcas</strong> que muestra quién tiene cada tipo. En cada marca y en cada modelo hay un campo para anotar sus <strong>dolores</strong>: las quejas que se ven en redes y reseñas de ese país.</p>
+<div class="mapa"><div class="panel"><h3>Árbol</h3><p class="hint">País → tipo de bota → marca → modelo.</p><div id="arbol"></div></div>
+<div class="panel plan"><h3>Plan México</h3><p class="hint">El referente único de cada tipo: lo que vamos a buscar con proveeduría.</p><div id="plan"></div></div>
+<div class="panel"><h3>Estructura global</h3><p class="hint">El mejor modelo de cada país por tipo de bota. La celda en naranja es la que pasó al Plan México.</p><div id="global"></div>
+<div class="acciones"><button class="b p" id="copiar">Copiar como Markdown</button><button class="b" id="bajar">Descargar selección</button><button class="b" id="limpiar">Volver a la selección inicial</button></div><div id="aviso" aria-live="polite"></div></div></div><p class="hint" id="pie"></p></section>
+<section id="pendientes" class="sec" data-plan="1"><p class="num">Plan 1 · tema 17 de 18</p><h2>Lo que falta definir</h2><ul>
+<li>Números reales de Guffo en México: pares por mes, costo de adquisición, devoluciones.</li>
+<li>Modelo, foto y precio de las marcas que ya tienen el tipo pero están sin modelo, y confirmar las marcadas "por confirmar".</li>
+<li>Los dolores de cada marca en cada país y de cada modelo (se anotan en el mapa).</li>
+<li>Referentes de soldador caña media en todos los países.</li>
+<li>El Plan México: un referente único por tipo de bota (se escoge en el mapa).</li>
+<li>Referentes de EE. UU. y Europa para agropecuaria, pantanera y bota blanca, y fotos de todos los países fuera de Colombia.</li>
+<li>Precios mayoristas de México, para compararlos con los de Colombia.</li>
+<li>Suela de las referencias marcadas "por definir".</li>
+<li>Color de marca y tecnología única.</li>
+<li>Lista corta de maquiladores en León con modelos certificados en NOM-113.</li>
+<li>Validación de origen T-MEC con agente aduanal.</li>
+</ul></section>
+<section id="fuentes" class="sec" data-plan="1"><p class="num">Plan 1 · tema 18 de 18</p><h2>Fuentes y límites</h2><p>Precios vistos entre el 14 y el 15 de diciembre de 2026. Colombia: mayorista sin IVA, dados por José. México, Estados Unidos, Italia, Alemania y Reino Unido: tienda en internet. Dólares con la TRM de 3.507,07 pesos colombianos, el FIX de Banxico de 19,759 pesos mexicanos, y el euro a 1,0865 y la libra a 1,2997 dólares (7 de diciembre de 2026).</p>
+<ul>
+<li>No hay ranking público por ventas en ningún país: los modelos son los más visibles en tiendas y comparadores.</li>
+<li>Los precios son de una sola consulta por modelo.</li>
+<li>En el cuadro de marcas, ● es visto en tienda o buscador; ○ sale del conocimiento general del catálogo de la marca y falta confirmarlo.</li>
+<li>Las descripciones de marcas de EE. UU. y Europa son conocimiento general del sector.</li>
+<li>La foto del Alpaca Ingeniero amarillo es generada con IA.</li>
+</ul></section>
+<section class="sec" id="plan-canales"><p class="num">Plan 2</p><h2>Plan de estructuración de canales</h2><p>Temario por construir. Sale de lo que quede definido en el plan 1: las referencias, el Plan México y los dolores.</p></section><section class="sec" id="plan-ventas"><p class="num">Plan 3</p><h2>Plan de ventas y escalamiento de ventas</h2><p>Temario por construir. Sale después del plan de canales.</p></section>
+</main>
+<footer>Guffo Seguridad · documento de trabajo. Los precios y las fuentes están en cada sección.</footer>
+<a class="flot" id="flot" href="#indice" aria-label="Volver al índice">↑ Volver al índice</a>
+<script src="datos.js"></script>
+<script>(function(){
+var f=document.getElementById("flot"),secs=[].slice.call(document.querySelectorAll("main section.sec")),grupos=[].slice.call(document.querySelectorAll(".indice details.grupo"));
+secs.forEach(function(s){s.classList.add("pag")});
+grupos.forEach(function(d){d.addEventListener("toggle",function(){if(d.open)grupos.forEach(function(o){if(o!==d)o.open=false})})});
+function tit(s){return s.querySelector("h2").textContent}
+secs.forEach(function(s,i){var n=document.createElement("div");n.className="navpag";var p=secs[i-1],q=secs[i+1],x="";
+ if(p)x+='<a href="#'+p.id+'"><small>← Anterior</small>'+tit(p)+'</a>';x+='<a class="idx" href="#indice">↑ Volver al índice</a>';
+ if(q)x+='<a class="sig" href="#'+q.id+'"><small>Siguiente →</small>'+tit(q)+'</a>';n.innerHTML=x;s.appendChild(n)});
+function ir(){var id=(location.hash||"").slice(1)||"portada",el=document.getElementById(id);
+ if(el&&!el.classList.contains("pag")){var s=el.closest?el.closest(".pag"):null;if(s){mostrar(s);el.scrollIntoView();return}}
+ if(!el||!el.classList.contains("pag"))el=document.getElementById("portada");mostrar(el);window.scrollTo({top:0,left:0,behavior:"instant"})}
+function mostrar(el){[].forEach.call(document.querySelectorAll(".pag"),function(p){p.classList.toggle("activa",p===el)});
+ f.classList.toggle("ver",el.id!=="indice"&&el.id!=="portada");
+ if(el.id==="indice"&&ultimo){var g=ultimo.dataset.plan==="1"?0:ultimo.id==="plan-canales"?1:2;grupos.forEach(function(d,i){d.open=i===g})}
+ if(el.classList.contains("sec"))ultimo=el}
+var ultimo=null;window.addEventListener("hashchange",ir);ir()})();</script>
+<script>(function(){
+var D=window.MAPA, CLAVE="guffo-mapa-seleccion-v4", S={g:{},p:{},d:{}}, abiertos={};
+function id(p,x){return p.id+"|"+x.tipo+"|"+x.marca+"|"+x.modelo}
+function inicial(){var g={};D.paises.forEach(function(p){p.modelos.forEach(function(x){if(x.sel)g[id(p,x)]=true})});return {g:g,p:{},d:{}}}
+function cargar(){try{var r=localStorage.getItem(CLAVE);if(r){var o=JSON.parse(r);if(o&&o.g&&o.p){o.d=o.d||{};return o}}}catch(e){}return inicial()}
+function guardar(){try{localStorage.setItem(CLAVE,JSON.stringify(S))}catch(e){}}
+function num(v,dec){return v.toLocaleString("es-CO",{minimumFractionDigits:dec,maximumFractionDigits:dec})}
+function usd(p,v){return v==null?null:v/p.tasa}
+function tusd(p,x){return x.precio==null?"sin precio":"USD "+num(usd(p,x.precio),2)}
+function el(t,c,txt){var e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e}
+function global(p,t){return p.modelos.filter(function(x){return x.tipo===t&&S.g[id(p,x)]})[0]||null}
+function nglobal(p){return p.modelos.filter(function(x){return S.g[id(p,x)]}).length}
+function plan(t){var k=S.p[t],r=null;if(k)D.paises.forEach(function(p){p.modelos.forEach(function(x){if(id(p,x)===k)r={p:p,x:x}})});return r}
+function marcarGlobal(p,x,on){p.modelos.forEach(function(y){if(y.tipo===x.tipo)delete S.g[id(p,y)]});if(on)S.g[id(p,x)]=true;else if(S.p[x.tipo]===id(p,x))delete S.p[x.tipo]}
+function marcarPlan(p,x,on){if(on){S.p[x.tipo]=id(p,x);marcarGlobal(p,x,true)}else delete S.p[x.tipo]}
+function dolor(clave,rotulo){var w=el("label","dolor");w.appendChild(el("span",null,rotulo));var t=document.createElement("textarea");t.rows=1;t.placeholder="Anotar aquí las quejas que se ven en redes y reseñas";t.value=S.d[clave]||"";t.oninput=function(){if(t.value.trim())S.d[clave]=t.value;else delete S.d[clave];guardar()};t.onchange=function(){pintarGlobal();pintarPlan();pintarDolores()};w.appendChild(t);return w}
+function dol(p,x){return [S.d["m|"+id(p,x)],S.d["b|"+p.id+"|"+x.marca]].filter(Boolean).join(" / ")}
+function cob(p,mk,t){if(p.modelos.some(function(x){return x.marca===mk&&x.tipo===t}))return 2;var m=(p.marcas||{})[mk];return m&&m[t]||0}
+function marcasDe(p){var l=[];p.modelos.forEach(function(x){if(l.indexOf(x.marca)<0)l.push(x.marca)});Object.keys(p.marcas||{}).forEach(function(k){if(l.indexOf(k)<0)l.push(k)});return l}
+function cuadro(p){var d=rama("tipo cuadro",p.id+"|cuadro","Cuadro de marcas: quién tiene qué",el("span","count",marcasDe(p).length+" marcas"),true);
+ d.appendChild(el("p","vacio","● tiene el tipo (visto en tienda o buscador) · ○ por confirmar · vacío: no encontrado"));
+ var sc=el("div","scroll"),tb=el("table","cob"),h=el("tr");h.appendChild(el("th",null,"Marca"));D.tipos.forEach(function(t){h.appendChild(el("th",null,t.corto))});tb.appendChild(h);
+ marcasDe(p).forEach(function(mk){var tr=el("tr");tr.appendChild(el("td","tt",mk));D.tipos.forEach(function(t){var c=cob(p,mk,t.id);tr.appendChild(el("td",c===2?"si":c===1?"quiza":null,c===2?"●":c===1?"○":""))});tb.appendChild(tr)});
+ sc.appendChild(tb);d.appendChild(sc);return d}
+function rama(clase,clave,titulo,cuenta,defecto){var d=el("details",clase);d.open=clave in abiertos?abiertos[clave]:!!defecto;d.ontoggle=function(){abiertos[clave]=d.open};var s=el("summary",null,titulo);if(cuenta)s.appendChild(cuenta);d.appendChild(s);return d}
+function casilla(clase,texto,on,fn){var l=el("label","chk "+clase+(on?" on":"")),i=document.createElement("input");i.type="checkbox";i.checked=on;i.onchange=function(){fn(i.checked)};l.appendChild(i);l.appendChild(document.createTextNode(texto));return l}
+function pintarArbol(){var a=document.getElementById("arbol");a.textContent="";
+ D.paises.forEach(function(p){var ne=nglobal(p);
+  var dp=rama("pais",p.id,p.nombre,el("span","count"+(ne?" on":""),ne+" de "+D.tipos.length+" tipos con referente · "+marcasDe(p).length+" marcas · "+p.modelos.length+" modelos"),false);
+  dp.appendChild(el("p","vacio",p.precio+", en "+p.moneda+"."+(p.moneda==="USD"?"":" Dólar a "+num(p.tasa,p.tasa<10?4:2)+" "+p.moneda+".")));
+  dp.appendChild(cuadro(p));
+  D.tipos.forEach(function(t){var ms=p.modelos.filter(function(x){return x.tipo===t.id}),k=p.id+"|"+t.id,g=global(p,t.id);
+   var todas=marcasDe(p).filter(function(mk){return cob(p,mk,t.id)>0});
+   var d=rama("tipo",k,t.nombre,el("span","count"+(g?" on":""),(g?g.marca+" · ":"")+todas.length+" marca"+(todas.length===1?"":"s")+" · "+ms.length+" modelo"+(ms.length===1?"":"s")),false);
+   if(p.terminos&&p.terminos[t.id])d.appendChild(el("p","vacio busca","En "+p.nombre+" se busca como: «"+p.terminos[t.id]+"»"));
+   if(!todas.length)d.appendChild(el("p","vacio","Ninguna marca encontrada todavía en "+p.nombre+"."));
+   var marcas=[];ms.forEach(function(x){if(marcas.indexOf(x.marca)<0)marcas.push(x.marca)});
+   marcas.forEach(function(mk){var de=ms.filter(function(x){return x.marca===mk}),km=k+"|"+mk;
+    var dm=rama("marca",km,mk,null,de.some(function(x){return S.g[id(p,x)]}));
+    dm.appendChild(dolor("b|"+p.id+"|"+mk,"Dolores de "+mk+" en "+p.nombre));
+    de.forEach(function(x){var esG=!!S.g[id(p,x)],esP=S.p[x.tipo]===id(p,x),l=el("div","modelo"+(esG?" g":"")+(esP?" p":""));
+     function tras(){guardar();abiertos[p.id]=true;abiertos[k]=true;abiertos[km]=true;pintar()}
+     if(x.img){var im=el("img","thumb");im.src=x.img;im.alt=x.marca+" "+x.modelo;im.loading="lazy";l.appendChild(im)}else l.appendChild(el("span","thumb nofoto","sin foto"));
+     var b=el("span");b.appendChild(el("div","mn",x.modelo));var mm=el("div","mm");mm.appendChild(document.createTextNode([x.material,x.nota].filter(Boolean).join(" · ")));
+     if(x.url){if(mm.textContent)mm.appendChild(document.createTextNode(" · "));var lk=el("a",null,"ver fuente");lk.href=x.url;lk.target="_blank";lk.rel="noopener";mm.appendChild(lk)}b.appendChild(mm);l.appendChild(b);
+     var pr=el("span","precio");if(x.precio==null){pr.appendChild(el("small",null,"sin precio"))}else{pr.appendChild(document.createTextNode(num(x.precio,p.moneda==="COP"||p.moneda==="MXN"?0:2)+" "+p.moneda));if(p.moneda!=="USD")pr.appendChild(el("small",null,"USD "+num(usd(p,x.precio),2)))}l.appendChild(pr);
+     var cs=el("span","checks");cs.appendChild(casilla("cg","Global",esG,function(on){marcarGlobal(p,x,on);tras()}));cs.appendChild(casilla("cp","Plan México",esP,function(on){marcarPlan(p,x,on);tras()}));l.appendChild(cs);l.appendChild(dolor("m|"+id(p,x),"Dolores de este modelo"));
+     dm.appendChild(l)});
+    d.appendChild(dm)});
+   todas.filter(function(mk){return marcas.indexOf(mk)<0}).forEach(function(mk){var c=cob(p,mk,t.id),km=k+"|"+mk;
+    var dm=rama("marca",km,mk,el("span","count"+(c===2?" on":""),c===2?"tiene el tipo · modelo por escoger":"por confirmar"),false);
+    dm.appendChild(dolor("b|"+p.id+"|"+mk,"Dolores de "+mk+" en "+p.nombre));d.appendChild(dm)});
+   dp.appendChild(d)});
+  a.appendChild(dp)})}
+function resumen(w,datos){var r=el("div","resumen");datos.forEach(function(a){var d=el("div");d.appendChild(el("b",null,a[0]));d.appendChild(document.createTextNode(a[1]));r.appendChild(d)});w.appendChild(r)}
+function pintarGlobal(){var c=document.getElementById("global");c.textContent="";var tot=0;D.paises.forEach(function(p){tot+=nglobal(p)});
+ resumen(c,[[tot,"referentes marcados"],[D.paises.filter(function(p){return nglobal(p)>0}).length+" de "+D.paises.length,"países con referentes"]]);
+ var sc=el("div","scroll"),tb=el("table","matriz"),h=el("tr");h.appendChild(el("th",null,"Tipo"));D.paises.forEach(function(p){h.appendChild(el("th",null,p.corto))});tb.appendChild(h);
+ D.tipos.forEach(function(t){var tr=el("tr");tr.appendChild(el("td","tt",t.nombre));
+  D.paises.forEach(function(p){var x=global(p,t.id),td=el("td",x?(S.p[t.id]===id(p,x)?"esplan":null):"vac");
+   if(!x)td.textContent="—";else{td.appendChild(el("b",null,x.marca));td.appendChild(el("div",null,x.modelo));td.appendChild(el("small",null,tusd(p,x)));var dd=dol(p,x);if(dd)td.appendChild(el("div","dd","Dolores: "+dd))}tr.appendChild(td)});
+  tb.appendChild(tr)});sc.appendChild(tb);c.appendChild(sc)}
+function pintarPlan(){var c=document.getElementById("plan");c.textContent="";var e=D.tipos.map(function(t){return {t:t,r:plan(t.id)}}),ok=e.filter(function(o){return o.r});
+ var datos=[[ok.length+" de "+D.tipos.length,"tipos definidos"]],cp=ok.filter(function(o){return o.r.x.precio!=null});
+ if(cp.length)datos.push(["USD "+num(cp.reduce(function(s,o){return s+usd(o.r.p,o.r.x.precio)},0)/cp.length,2),"precio promedio del referente"]);resumen(c,datos);
+ var sc=el("div","scroll"),tb=el("table"),h=el("tr");["Tipo","País","Marca","Modelo","Material","USD","Dolores a resolver"].forEach(function(x,i){h.appendChild(el("th",i===5?"n":null,x))});tb.appendChild(h);
+ e.forEach(function(o){var tr=el("tr",o.r?null:"falta");tr.appendChild(el("td",null,o.t.nombre));
+  if(!o.r){var td=el("td",null,"Sin escoger");td.colSpan=6;tr.appendChild(td)}else{var x=o.r.x,p=o.r.p;[p.corto,x.marca,x.modelo,x.material||"—"].forEach(function(v){tr.appendChild(el("td",null,v))});tr.appendChild(el("td","n",x.precio==null?"—":num(usd(p,x.precio),2)));tr.appendChild(el("td",null,dol(p,x)||"Por anotar"))}
+  tb.appendChild(tr)});sc.appendChild(tb);c.appendChild(sc)}
+function markdown(){var s="# Mapa de referentes\n\nActualizado: "+D.actualizado+"\n\n## Plan México: lo que vamos a buscar con proveeduría\n\n| Tipo | País | Marca | Modelo | Material | USD | Dolores |\n| --- | --- | --- | --- | --- | --- | --- |\n";
+ D.tipos.forEach(function(t){var r=plan(t.id);s+=r?"| "+t.nombre+" | "+r.p.corto+" | "+r.x.marca+" | "+r.x.modelo+" | "+(r.x.material||"")+" | "+(r.x.precio==null?"sin precio":num(usd(r.p,r.x.precio),2))+" | "+dol(r.p,r.x).replace(/\n/g," ")+" |\n":"| "+t.nombre+" | Sin escoger | | | | | |\n"});
+ s+="\n## Estructura global: el mejor modelo de cada país\n\n| Tipo | "+D.paises.map(function(p){return p.corto}).join(" | ")+" |\n| --- |"+D.paises.map(function(){return " --- |"}).join("")+"\n";
+ D.tipos.forEach(function(t){s+="| "+t.nombre+" | "+D.paises.map(function(p){var x=global(p,t.id);return x?x.marca+" "+x.modelo+" ("+tusd(p,x)+")":"—"}).join(" | ")+" |\n"});var ks=Object.keys(S.d);if(ks.length){s+="\n## Dolores anotados\n\n";D.paises.forEach(function(p){var vistos={};p.modelos.forEach(function(x){var kb="b|"+p.id+"|"+x.marca;if(S.d[kb]&&!vistos[kb]){vistos[kb]=1;s+="- "+p.corto+" · "+x.marca+": "+S.d[kb].replace(/\n/g," ")+"\n"}var km="m|"+id(p,x);if(S.d[km])s+="- "+p.corto+" · "+x.marca+" "+x.modelo+": "+S.d[km].replace(/\n/g," ")+"\n"})})}return s}
+function aviso(t){var a=document.getElementById("aviso");a.textContent=t;setTimeout(function(){if(a.textContent===t)a.textContent=""},4000)}
+function bajar(nombre,texto){var u=URL.createObjectURL(new Blob([texto],{type:"text/markdown"}));var a=el("a");a.href=u;a.download=nombre;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},1000)}
+document.getElementById("copiar").onclick=function(){var t=markdown();if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){aviso("Copiado.")},function(){bajar("mapa-de-referentes.md",t);aviso("No se pudo copiar; se descargó el archivo.")})}else{bajar("mapa-de-referentes.md",t);aviso("Se descargó el archivo.")}};
+document.getElementById("bajar").onclick=function(){bajar("mapa-de-referentes.md",markdown());aviso("Archivo descargado.")};
+document.getElementById("limpiar").onclick=function(){S=inicial();guardar();pintar();aviso("Selección inicial restaurada.")};
+function pintarDolores(){var c=document.getElementById("lista-dolores");if(!c)return;c.textContent="";c.className="dol";var hay=false;
+ D.paises.forEach(function(p){var items=[],vistos={};marcasDe(p).forEach(function(mk){var kb="b|"+p.id+"|"+mk;if(S.d[kb])items.push([mk,"marca",S.d[kb]]);
+   p.modelos.filter(function(x){return x.marca===mk}).forEach(function(x){var km="m|"+id(p,x);if(S.d[km])items.push([mk+" · "+x.modelo,D.tipos.filter(function(t){return t.id===x.tipo})[0].nombre,S.d[km]])})});
+  if(!items.length)return;hay=true;c.appendChild(el("h4",null,p.nombre));var ul=el("ul");items.forEach(function(i){var li=el("li");li.appendChild(el("b",null,i[0]));li.appendChild(document.createTextNode(" ("+i[1]+"): "+i[2]));ul.appendChild(li)});c.appendChild(ul)});
+ if(!hay)c.appendChild(el("p","vacio","Todavía no hay dolores anotados. Abra una marca o un modelo en el mapa y escriba las quejas que vea en sus redes y reseñas."))}
+function pintar(){pintarArbol();pintarGlobal();pintarPlan();pintarDolores()}
+S=cargar();document.getElementById("pie").textContent="Precios vistos entre el 14 y el 15 de diciembre de 2026. Colombia: los referentes van a precio mayorista sin IVA; las demás opciones, a precio de tienda. Los demás países: tienda en internet. Euro y libra convertidos con la tasa del 7 de diciembre de 2026.";pintar();
+})();
+</script>
+</body></html>
